@@ -9,7 +9,7 @@ O projeto conta com a colaboração de diversas pessoas e aqui podemos acompanha
 > ""
 ## Giulia Nardi
 > ""
-<p> Giulia Nardi é a líder do setor de Design e Estética do Projeto. Tal responsabilidade foi eleita uma vez que foi reconhecida pelas habilidades com desenho e prévia experiência com modelagem 3D e desenho técnico.
+<p> Giulia Nardi é a líder do setor de Design e Estética do Projeto. Tal responsabilidade foi eleita uma vez que foi reconhecida pelas habilidades com desenho e prévia experiência com modelagem 3D e desenho técnico.</p>
 ## Luciana Marques
 > ""
 ## Matheus Andrade
