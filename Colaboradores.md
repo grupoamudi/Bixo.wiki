@@ -3,6 +3,8 @@ O projeto conta com a colaboração de diversas pessoas e aqui podemos acompanha
 
 ## Alexandre Frederick
 > ""
+## Artur Ribeiro
+> ""
 ## Felipe Kenzo
 > ""
 ## Fernanda Damasceno
@@ -17,8 +19,12 @@ O projeto conta com a colaboração de diversas pessoas e aqui podemos acompanha
 > "_Qual a sua opinião sobre Cheddar ser um derivado de petróleo?_"
 ## Pietro Santana
 > ""
-<p> Pietro Santana iniciou a leitura do livro "Scrum, como fazer o dobro do trabalho na metade do tempo" para aplicar em gestão de projetos.</p>
+<p> Pietro Santana iniciou a leitura do livro "Scrum, como fazer o dobro do trabalho na metade do tempo" para aplicar em gestão de projetos. Ele é o líder do setor de Movimentação do projeto</p>
 
 ## Raquel de Andrade
 > ""
-## 
+## Vinícius Ariel
+> ""
+<p> Vinícius Ariel é o líder do setor de Interação do projeto.</p>
+## Wesley Pereira
+> "Eu estou indignado, quem convidou o Pietro para essa reunião?"
