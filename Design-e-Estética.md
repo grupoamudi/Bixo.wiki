@@ -21,6 +21,7 @@
 <p>A escolha feita para o mecanismo de locomoção do Bixo foi feito de forma a evitar um design hostil e assustador de tal forma que seu Design fosse convidativo para interagir com o público. Membros, articulados ou não, apresentaram receio entre os presentes justamente por conferir um ar hostil à obra. O design compacto atendeu ao requisito de previsibilidade na interação além de ser o mais simples, tecnicamente, de implementar. A total visibilidade de suas extensões, no caso, nenhuma, não deixa mistérios à quem for interagir quanto às possibilidades de hostilidade da obra.</p>
 
 # Resultado
+Foi escolhido uma arte conceitual para o Bixo:
 
 
 # Referências
