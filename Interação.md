@@ -1,3 +1,6 @@
+# Introdução
+Esse setor está sendo liderado pelo <a href="https://github.com/grupoamudi/Bixo/wiki/Colaboradores">Vinícius Ariel</a>.
+
 # Ideias
 * Reagir à tentativas de carinho.
 * Reagir à chuva.
