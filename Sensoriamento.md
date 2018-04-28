@@ -1,7 +1,4 @@
 # Introdução
-
-# Referências
-
-# Motivos
+Foram eleitos alguns componentes para o sensoriamento do Bixo para poder se implementar as diretrizes do setor de Interações. Entre eles foram escolhidos Sonares para obter informação quanto à proximidade do bixo com obstáculos, Sensor de luz e temperatura agindo de forma conjunta para implementar interação similar ao "Carinho" intencionado e um sensor de humidade para possuir comportamento diferenciado na chuva. Foi encontrado durante as pesquisas um módulo de reconhecimento de voz. Há de se pesquisar a capacidade do módulo para saber se um desempenho melhor não pode ser obtido aplicando uma PLN para ser processada na placa do Bixo lendo entrada de um microfone a ele plugado.
 
 # Resultado
