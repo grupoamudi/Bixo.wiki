@@ -26,5 +26,6 @@ O projeto conta com a colaboração de diversas pessoas e aqui podemos acompanha
 ## Vinícius Ariel
 > ""
 <p> Vinícius Ariel é o líder do setor de Interação do projeto.</p>
+
 ## Wesley Pereira
 > "Eu estou indignado, quem convidou o Pietro para essa reunião?"
